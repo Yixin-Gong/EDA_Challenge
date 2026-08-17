@@ -1,3 +1,5 @@
+
+
 # EDA_Challenge
 
 ![Version](https://img.shields.io/badge/Version-1.0.1-brightgreen.svg)&nbsp;&nbsp;![Build](https://img.shields.io/badge/Build-Passed-success.svg)&nbsp;&nbsp;![License](https://img.shields.io/badge/License-AGPL-blue.svg)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;English / [中文](https://github.com/ZhuYanzhen1/EDA_Challenge/blob/master/README_CN.md)
@@ -18,6 +20,7 @@ $ EDA_Challenge -v                               # Get version information
 $ EDA_Challenge --gui                            # Start the program as a GUI
 $ EDA_Challenge --file <VCD file path>           # Specify the VCD file to be counted
 $ EDA_Challenge --glitch --file <VCD file path>  # Enable glitch counting
+$ EDA_Challenge --multi --file <VCD file path>   # Enable multi-threaded statistics
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;The advanced usage of the program is to specify the statistical time range and specify the module statistics. The advanced usage can only be achieved through the command line, you cannot specify the statistical time range and specify the module statistics through the GUI interface: 
